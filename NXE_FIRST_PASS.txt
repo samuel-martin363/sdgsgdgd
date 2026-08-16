@@ -1,0 +1,40 @@
+ACTUAL NXE 9199 - SAFE FIRST PASS
+Prepared: 2026-08-05
+
+WHAT THIS PASS CHANGES
+- FreestyleNXE remains the default dashboard.
+- PluginUI remains plugin1 for the NXE-style Guide.
+- Proto is loaded from USB as plugin2.
+- Holding LB during the post-exploit dashboard handoff launches actual NXE 9199.
+- A, B, X, and Y retain their existing Aurora, Freestyle, XeXMenu, and Metro routes.
+
+FIRST TEST
+1. Safely eject the USB from Windows and plug it into the Xbox 360.
+2. Start BadUpdate exactly as before.
+3. Hold LB while XeUnshackle is handing off to the dashboard.
+4. Release LB when the dashboard begins loading.
+5. Expected result: the genuine NXE 2.0.9199.0 dashboard appears.
+
+ALTERNATE TEST ROUTE
+- Let Freestyle load normally.
+- Open XeXMenu with the existing X route.
+- Launch Usb0:\Dashboards\NXE-9199\dash.xex.
+- Do not launch Proto.xex manually; it is a background compatibility plugin.
+
+RECOVERY
+- Normal boot with no button still targets FreestyleNXE.
+- B explicitly targets FreestyleNXE.
+- Y targets the stock Metro dashboard at Sfc:\dash.xex.
+- If Proto causes a repeatable problem, copy
+  Recovery\Configs\launch-Freestyle-no-Proto.ini to the USB root as launch.ini.
+
+SAFETY
+- No NAND, Flash:, or Sfc: files were modified.
+- The NXE and Proto files are loaded entirely from USB.
+- Powering off removes the temporary exploited session.
+- Keep the console offline during this test.
+
+NOT IN THIS FIRST PASS
+- NXE is not the default yet.
+- Shortcut360 game/app tiles have not been generated yet.
+- Blades has not been installed.

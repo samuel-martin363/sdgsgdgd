@@ -1,0 +1,46 @@
+BLADES 6717 - SAFE FIRST PASS
+Prepared: 2026-08-06
+
+WHAT THIS PASS CHANGES
+- FreestyleNXE remains the safe default.
+- Holding START during the post-XeUnshackle handoff launches Blades 2.0.6717.0.
+- Holding LB still launches NXE 2.0.9199.0.
+- A, B, X, and Y still route to Aurora, FreestyleNXE, XeXMenu, and Metro.
+- Proto remains plugin2 because both old dashboard packages require its patches.
+- Proto.ini now enables disableHudRestriction for the Guide on old dashboards.
+- PluginUI remains plugin1 and uses its installed NXE Guide theme.
+
+FIRST BLADES TEST
+1. Safely eject the USB from Windows and connect it to the Xbox 360.
+2. Start BadUpdate through Rock Band Blitz exactly as before.
+3. At the XeUnshackle information screen, press Back once.
+4. Immediately hold START (the small button right of the Guide button).
+5. Keep holding through the transition and release when Blades appears.
+6. Once Blades is stable, press the Guide button once and test the Guide.
+
+IMPORTANT GUIDE LIMIT
+- The downloaded Blades archives contain only dash.xex and shrdres.xzp.
+- They do not contain a Blades Guide plugin or PluginUI Blades theme.
+- The active setup should restore a functional Guide and applies PluginUI's NXE
+  styling, but it cannot honestly be called the authentic animated Blades Guide.
+- A public Blades Guide build should be tested separately when its developer
+  releases one; do not substitute old hud.xex files from a different kernel.
+
+EXPECTED OLD-DASHBOARD LIMITS
+- Some newer GOD games, apps, avatars, themes, Kinect pages, and settings may not
+  appear or may not work in a dashboard from 2008.
+- Use FreestyleNXE, Aurora, or XeXMenu for anything Blades cannot enumerate.
+- Never accept a system update prompt from an old dashboard session.
+
+RECOVERY
+- Normal handoff with no held button still loads FreestyleNXE.
+- Y loads stock Metro.
+- If PluginUI causes the Guide to fail, restore
+  Recovery\Configs\launch-Blades-Proto-only.ini as the USB root launch.ini.
+- For the most conservative setup, restore
+  Recovery\Configs\launch-Freestyle-safe-no-old-dash.ini as launch.ini.
+
+SAFETY
+- No NAND, Flash:, or Sfc: files were written or replaced.
+- Blades, NXE, Proto, and PluginUI all load from USB for the current powered-on
+  exploit session only. Powering off returns the console to stock behavior.

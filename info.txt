@@ -1,0 +1,22 @@
+USB setup: combined Xbox storage + BadUpdate/XeUnshackle mod USB
+Updated: 2026-08-05
+
+This is now the newer 128 GB replacement drive. It contains the original Xbox
+Content plus the complete mod setup and extracted games. The older 60 GB
+BADUPDATE drive has been retired from Xbox duty.
+
+Default dashboard: FreestyleNXE
+Alternate dashboard: hold A for Aurora
+File manager: hold X for XeXMenu
+Stock dashboard: hold Y for Metro
+
+PluginUI 1.0 is enabled with NXE theme 1.4.2.
+Freestyle green and blue NXE-orb skins are installed.
+AuroraNXE skin/layout/backgrounds are installed as an alternate NXE experience.
+Simple 360 NAND Flasher v1.5b READ-ONLY is installed for safe NAND backup only.
+
+The old black-transition FakeAnim setup is disabled and archived in Recovery\DisabledApps:
+BadUpdate cannot replace the first stock boot animation, and a second post-exploit
+video adds delay and another possible failure point.
+
+Read MOD_USB_GUIDE.txt before using or changing the setup.

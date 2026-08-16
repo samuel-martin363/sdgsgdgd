@@ -1,0 +1,167 @@
+XBOX 360 COMBINED MAIN + MOD USB - QUICK GUIDE
+Updated: 2026-08-06
+
+COMBINED-DRIVE STATUS
+- This newer 128 GB replacement USB now holds profiles/saves, Xbox Content,
+  extracted games, BadUpdate, FreestyleNXE, Aurora, plugins, and recovery files.
+- FreestyleNXE and Aurora scan paths are tied to this drive and cover \Games\,
+  \Content\, \Apps\, \Emulators\, and \Homebrew\.
+- The failed partial Kinect Sports installation was not transferred.
+- Recovery\IncompleteCopies is an archive only and is not a playable-games path.
+
+WHAT LOADS BY DEFAULT
+- BadUpdate still starts exactly the same way as before.
+- FreestyleNXE remains the default dashboard.
+- PluginUI is enabled in plugin slot 1 and uses its NXE theme.
+- PluginUI changes the Xbox Guide overlay; it does not replace the retail dashboard.
+
+QUICK-LAUNCH BUTTONS
+At the XeUnshackle information screen, press Back once, then immediately hold:
+- no button: FreestyleNXE (default)
+- A: Aurora
+- B: FreestyleNXE
+- X: XeXMenu
+- Y: stock Metro dashboard
+- START: Blades 6717 dashboard
+- LB: NXE 9199 dashboard
+Release after the selected dashboard appears. These are loading shortcuts, not
+hotkeys to press while already browsing a dashboard.
+
+FREESTYLE NXE SKINS
+- DefaultOrb-NXE: current green-orb NXE-style skin.
+- DefaultBlueOrb: the same stable FSD3 base with the blue orb option.
+- Default: untouched emergency fallback.
+
+To change one: Freestyle Settings > Skins, choose the skin, apply it, and restart Freestyle.
+If a skin looks wrong, choose Default, restart, and then try another skin.
+
+AURORA NXE ALTERNATIVE
+An AuroraNXE skin, matching CoverFlow layout, and NXE backgrounds are installed.
+In Aurora:
+1. Press B and open Theme.
+2. Select the NXE skin.
+3. Select the "AuroraNXE by jveda" CoverFlow layout.
+4. Turn Aurora animations off if the UI flickers or feels slow.
+5. Optional: hide the profile/disc panel and enable "RSS Feed on Button Bar" for the NXE stage.
+6. Restart Aurora.
+
+PLUGINUI RECOVERY
+If PluginUI causes a black screen, freeze, or boot loop:
+1. Power the console off.
+2. Connect this USB to the PC.
+3. Copy Recovery\Configs\launch-PluginUI-OFF.ini to the USB root.
+4. Rename that copied file to launch.ini, replacing the root launch.ini.
+
+To turn PluginUI back on later, do the same with launch-PluginUI-ON.ini.
+
+TOOLS ALREADY ON THE USB
+- Aurora: modern game/app launcher, file manager, temperatures, scripts, FTP.
+- FreestyleNXE: NXE-style launcher, file manager, DVD extraction, temperatures.
+- XeXMenu: basic file manager and XEX launcher.
+- NXE2GOD: converts games installed by the retail dashboard from owned discs into GOD entries.
+- GamePad36ster: controller input and rumble tester.
+- TimeFixer: fixes the console clock range.
+- Lightshow: Ring of Light/LED tester.
+- qLoader 1.0.0: a lightweight native launcher for favorites and recently
+  played Xbox 360/Original Xbox titles. It is available as an app and an
+  NXE/Blades demo tile; it was not made the default dashboard.
+- FFPlay: plays most 720p videos. Press A for playback controls. Its own readme
+  warns that 1080p, fast-forward, and rewind can be unstable.
+- MOSSAD 0.2PR: a native music player/visualizer. Put MP3/WAV files in
+  Apps\MOSSAD\Audio and use LB/RB to change tracks. A legal original track,
+  Neon Circuit.wav, is included so it works immediately.
+- MilkyTracker r325: a native tracker/music creator. This USB uses the retail
+  JTAG build. A USB keyboard is recommended; the left stick plus X/Y simulate
+  a mouse.
+- Beats of Rage: a complete native beat-'em-up under Homebrew\Beats of Rage.
+- Clone Hero Xbox 360 Edition: under Homebrew\Clone Hero. One original playable
+  song, Neon Circuit, is installed for Easy/Medium/Hard/Expert. Add only songs
+  you are allowed to use under Media\Raw\Songs.
+- FCE360 Enhanced: NES emulator; add only ROMs you legally own to its roms folder.
+- SNES360 Enhanced: SNES emulator; add only ROMs you legally own to its Roms folder.
+- Salvia 360 v1.0.3: 20 emulator cores; add only your own lawful dumps to
+  Emulators\Salvia-360\roms\<system> and launch the matching .xex.
+- Freedoom 0.13.0 Phase 1 and Phase 2: free/open-source campaigns. Launch
+  Emulators\Salvia-360\prboom.xex, then choose freedoom1.wad or freedoom2.wad.
+- 360sweeper v1.0.1: native Xbox 360 Minesweeper homebrew installed as Content;
+  run a Freestyle content scan and launch it like a normal game.
+- 240p Test Suite: official free/open-source display tools installed for three
+  Salvia cores. Launch Snes9x.xex and choose 240pSuite-SNES-1.10.sfc, launch
+  Genesis-Plus-GX.xex and choose 240pSuite-Genesis-1.32.bin, or launch
+  beetle-pce-fast.xex and choose 240pSuite-PCE-1.15.pce. The grid, overscan,
+  color bars, sharpness, scrolling, and lag tests are the most useful starting
+  points. Results include Salvia and the Xbox video-output path, so they are not
+  identical to testing on the original SNES/Genesis/PC Engine hardware.
+
+NXE / BLADES DASHBOARD TILES
+- Five tiny game forwarders are installed for FIFA 16, Kinect Sports,
+  Minecraft, Sonic Generations, and Just Dance 2018. Each launches the existing
+  copy under \Games\; it is not a second copy of the game.
+- FreestyleNXE and Aurora have direct demo-type tiles. On NXE/Blades, check the
+  Games/Demos area if they do not appear beside normal games.
+- Fully restart the console and run BadUpdate before checking for new tiles.
+  Freestyle/Aurora scanning is unrelated to the retail dashboard's Content list.
+- If a forwarder fails, launch the same source XEX from XeXMenu first. Do not
+  delete the real \Games\ or \Apps\ folder while troubleshooting the tile.
+- The forwarder inventory and SHA-256 hashes are stored at
+  Recovery\Manifests\DASHBOARD_SHORTCUTS_SHA256.csv.
+
+AURORA UTILITY SCRIPTS ALREADY INSTALLED
+Open Aurora, press Back, choose Scripts, then Utility:
+- ConsoleInfo: detailed console information.
+- TempViewer: a quick temperature display.
+- TextViewer: reads text files such as this guide on the console.
+- DiscInstaller and DiscRipper: copy discs you own.
+- DVDEject: opens/closes the tray without touching the sticky tray.
+- ExportGamesList: writes a list of the games Aurora can see.
+- HomebrewStore v5: installs utilities, emulators, and legal homebrew when internet is available.
+- Mod Hub Quick Help: displays the button and storage cheat sheet.
+- Mod Hub Library Scan: safely starts Aurora's normal scan of all five paths.
+- TUdumper: exports installed title updates into qLoader's supported layout.
+
+FREESTYLE DISCOVERY
+Freestyle's scan-at-boot setting remains enabled, and its Apps and Homebrew
+paths already cover these additions. Restart Freestyle and allow its scan to
+finish. If something is missing, run one manual content scan; do not add the
+same broad path twice.
+
+NO CUSTOM REPLACEMENT UI
+No custom branded splash, replacement dashboard, fake boot screen, or new boot
+plugin was installed in this expansion. It uses the existing NXE/Freestyle
+presentation and adds software underneath it.
+
+DISABLED DIAGNOSTIC TOOL
+- Simple360NANDFlasher-READ-ONLY was moved out of Apps to
+  Recovery\DisabledApps\Simple360NANDFlasher-READ-ONLY. It was not deleted.
+- Keeping it off the app shelf prevents an accidental NAND utility launch.
+- Never replace it with a normal writable NAND flasher on a BadUpdate-only console.
+
+INSTALLING ANOTHER APP MANUALLY
+1. On the PC, create Apps\App Name on this USB.
+2. Extract the app so its default.xex is directly inside that folder.
+3. In Freestyle or Aurora, add/keep an Apps scan path with depth 2, then scan.
+4. Or launch default.xex directly from the dashboard file manager.
+
+INSTALLING A FREESTYLE SKIN
+Copy its .xzp file to Apps\FreestyleNXE\Skins, restart Freestyle, then select it under Skins.
+
+INSTALLING AN AURORA SKIN
+Copy its .xzp file to Apps\Aurora\Skins, restart Aurora, then select it under Theme.
+
+HOMEBREW STORE (WHEN INTERNET IS AVAILABLE)
+HomebrewStore v5 is already installed. In Aurora press Back > Scripts > Utility > HomebrewStore.
+Install only utilities, emulators, and legal homebrew you understand. Avoid NAND writers and extra system plugins. After an app installs, add or refresh the matching Apps, Homebrew, Games, or Emulators scan path in Aurora.
+
+BOOT-ANIMATION LIMIT
+BadUpdate runs only after the stock dashboard has already booted, so this USB cannot replace the console's first retail boot animation. FakeAnim can only add a second post-exploit video. The old black-transition FakeAnim setup is disabled and archived under Recovery\DisabledApps because it adds delay and another failure point. AuroraNXE supplies its own NXE-style loading screen when Aurora starts.
+
+SAFE USE
+- Keep the console offline while starting BadUpdate.
+- Do not unplug this USB while Freestyle, Aurora, a game, or a plugin is using it.
+- Eject the drive in Windows before unplugging it.
+- Keep the PC backup and the pre-merge audit before changing anything important.
+- This combined replacement drive passed a read-only CHKDSK after the merge.
+- The older 60 GB BADUPDATE drive is retired from Xbox duty; do not put the only
+  copy of a save, game, or exploit setup on it.
+- When copying an owned disc, confirm the destination is this drive's \Games\
+  folder. With the old USB removed, the combined drive should normally be Usb0:.

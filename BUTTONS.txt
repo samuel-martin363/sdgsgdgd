@@ -1,0 +1,36 @@
+XBOX 360 MOD USB - BUTTON CHEAT SHEET
+Updated: 2026-08-06
+
+THESE ARE DASHBOARD-HANDOFF SHORTCUTS, NOT HOTKEYS INSIDE A DASHBOARD.
+
+At the XeUnshackle information screen:
+1. Press the small Back button once to exit XeUnshackle.
+2. Immediately press and HOLD exactly one destination button on controller 1.
+3. Keep holding through the black/loading transition, then release when the
+   selected dashboard or app appears.
+
+  No held button = FreestyleNXE (safe default)
+  START          = actual Blades dashboard 2.0.6717.0 test
+  LB             = actual NXE dashboard 2.0.9199.0 test
+  A              = Aurora
+  B              = FreestyleNXE
+  X              = XeXMenu
+  Y              = stock Metro dashboard (Sfc:\dash.xex)
+
+START is the small button to the RIGHT of the glowing Guide button.
+BACK is the small button to the LEFT of the glowing Guide button.
+LB is the upper-left shoulder bumper above the left trigger.
+
+Do not keep holding Back. Back exits XeUnshackle; it is not a destination.
+Tapping these buttons while browsing Freestyle, NXE, or Blades only performs
+that dashboard's normal action.
+
+GUIDE / HUD
+- Proto.ini enables disableHudRestriction so old dashboards may open the Guide.
+- PluginUI is loaded with its NXE theme. It is not an authentic Blades Guide.
+- If the Guide remains unavailable, use the Proto-only diagnostic launch config.
+
+RECOVERY
+- Powering off ends the temporary exploited session.
+- No NAND or Flash files are modified by these dashboard tests.
+- Recovery configs are in Usb:\Recovery\Configs.

@@ -1,0 +1,25 @@
+MOD USB SOURCES AND CHECKSUMS
+Updated: 2026-08-05
+
+PluginUI 1.0 (local package)
+Source file: C:\Users\owner\Downloads\PluginUI 1.0.zip
+SHA-256: 9CD17CDDDF76D50E3C865721A05EB495FC22FE86B14EDB7FB2DA6068BD6FEB25
+
+PluginUI NXE theme 1.4.2 (local package)
+Source file: C:\Users\owner\Downloads\NXE.zip
+SHA-256: AE60BE69F3C4D8A3D4569401FEF626FECA0FC397B73829D732BE2C93244B6EA9
+
+Freestyle DefaultBlueOrb skin
+Source: https://www.realmodscene.com/index.php?/topic/21629-default-skin-with-orb-animation-enabled/
+Downloaded file SHA-256: AA9FE848C01D6A28A6118A4FF6D4DB76C18283A331F040FB4F9493AFF59A66EC
+
+AuroraNXE by jveda, revision 05
+Source discussion: https://www.realmodscene.com/index.php?/topic/18985-auroranxe-nxe-skin-layout-for-aurora-07b/
+Author-provided mirror archive SHA-256: 1153F99F4D0F149774F5570F302740003EB4C6B3D7C80FA6C1E41798AFD0C702
+
+Simple 360 NAND Flasher v1.5b Read Only
+Source: https://github.com/alex-free/XDK_Projects/releases/tag/v1.5b
+Downloaded archive SHA-256: 2EFFCC2862CD7A160F5BC5D966D5B912D2EE1D4579D4D10183C231868470B7C7
+
+PC recovery backup made before this update:
+C:\Users\owner\Downloads\XboxWine-Shelf-V2\.codex-usb-refresh-backup\MODUSB_pre_PluginUI_20260805-165706
